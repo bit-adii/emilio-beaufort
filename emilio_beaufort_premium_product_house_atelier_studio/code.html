@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Emilio Beaufort | European Hair Certification</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&amp;family=Outfit:wght@300;400;500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary": "#ffffff",
+              "surface-container-high": "#ede8de",
+              "surface-container-lowest": "#ffffff",
+              "secondary": "#8d4d31",
+              "surface-variant": "#e7e2d8",
+              "surface-container-low": "#f8f3e9",
+              "on-secondary": "#ffffff",
+              "outline-variant": "#d9c2ba",
+              "tertiary-fixed": "#e9e1dd",
+              "inverse-primary": "#ffb599",
+              "surface-tint": "#8f4c31",
+              "background": "#fef9ef",
+              "on-secondary-container": "#783c21",
+              "surface-container-highest": "#e7e2d8",
+              "secondary-container": "#fdaa87",
+              "on-surface-variant": "#53433d",
+              "surface": "#fef9ef",
+              "on-tertiary-fixed": "#1e1b19",
+              "surface-dim": "#dedad0",
+              "on-tertiary-fixed-variant": "#4a4643",
+              "inverse-on-surface": "#f5f0e6",
+              "on-surface": "#1d1c16",
+              "on-error-container": "#93000a",
+              "surface-bright": "#fef9ef",
+              "inverse-surface": "#32302a",
+              "tertiary-container": "#605b58",
+              "on-secondary-fixed-variant": "#70371c",
+              "on-primary": "#ffffff",
+              "primary": "#6f331a",
+              "tertiary": "#484441",
+              "on-primary-container": "#ffc9b5",
+              "secondary-fixed-dim": "#ffb597",
+              "secondary-fixed": "#ffdbcd",
+              "on-primary-fixed": "#370e00",
+              "primary-container": "#8c4a2f",
+              "surface-container": "#f2ede3",
+              "primary-fixed": "#ffdbce",
+              "on-secondary-fixed": "#360f00",
+              "error": "#ba1a1a",
+              "primary-fixed-dim": "#ffb599",
+              "on-primary-fixed-variant": "#72361c",
+              "tertiary-fixed-dim": "#ccc5c2",
+              "outline": "#86736c",
+              "on-tertiary-container": "#dbd3d0",
+              "on-background": "#1d1c16",
+              "error-container": "#ffdad6",
+              "on-error": "#ffffff"
+            },
+            borderRadius: {
+              "DEFAULT": "0.125rem",
+              "lg": "0.25rem",
+              "xl": "0.5rem",
+              "full": "0.75rem"
+            },
+            fontFamily: {
+              "headline": ["Libre Baskerville", "serif"],
+              "body": ["Outfit", "sans-serif"],
+              "label": ["Outfit", "sans-serif"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+      .grain-overlay {
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+        opacity: 0.05;
+        pointer-events: none;
+      }
+      .linen-texture {
+        background-image: radial-gradient(circle at 2px 2px, rgba(140, 74, 47, 0.05) 1px, transparent 0);
+        background-size: 40px 40px;
+      }
+      .liquid-glass {
+        background: rgba(240, 235, 225, 0.1);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(140, 74, 47, 0.1);
+      }
+      .text-spaced {
+        letter-spacing: 0.2em;
+      }
+      .roman-numeral {
+        font-family: 'Libre Baskerville', serif;
+        opacity: 0.3;
+      }
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+      }
+      @keyframes mirror-shimmer {
+        0% { transform: translateX(-100%) rotate(25deg); }
+        100% { transform: translateX(200%) rotate(25deg); }
+      }
+      .shimmer-effect::after {
+        content: '';
+        position: absolute;
+        top: -100%;
+        left: -100%;
+        width: 100%;
+        height: 300%;
+        background: linear-gradient(to right, transparent, rgba(255,255,255,0.1), transparent);
+        animation: mirror-shimmer 8s infinite linear;
+        pointer-events: none;
+      }
+      .hair-transition {
+        transition: all 400ms cubic-bezier(0.4, 0, 0.2, 1);
+      }
+      .reveal-hidden {
+        opacity: 0;
+        transform: translateY(20px);
+        transition: all 0.8s ease-out;
+      }
+      .reveal-visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    </style>
+</head>
+<body class="bg-[#F0EBE1] text-[#1C1917] font-body selection:bg-[#8C4A2F] selection:text-white overflow-x-hidden">
+<!-- Global Noise Overlay -->
+<div class="fixed inset-0 z-[100] grain-overlay"></div>
+<!-- Navigation -->
+<nav class="fixed top-0 w-full z-50 bg-[#F0EBE1]/80 backdrop-blur-xl dark:bg-[#1C1917]/80 flex justify-between items-center px-12 py-6 max-w-none shadow-[0_20px_40px_rgba(140,74,47,0.05)]">
+<div class="font-['Libre_Baskerville'] text-2xl font-normal text-[#1C1917] dark:text-[#F0EBE1]">
+            Emilio Beaufort
+        </div>
+<div class="hidden md:flex items-center gap-12">
+<a class="font-['Outfit'] uppercase text-xs tracking-[0.2em] text-[#8C4A2F] border-b border-[#8C4A2F]/30 pb-1 hover:text-[#8C4A2F] transition-colors duration-600 ease-out" href="#">Heritage</a>
+<a class="font-['Outfit'] uppercase text-xs tracking-[0.2em] text-[#1C1917]/70 dark:text-[#F0EBE1]/70 hover:text-[#8C4A2F] transition-colors duration-600 ease-out" href="#">Methodology</a>
+<a class="font-['Outfit'] uppercase text-xs tracking-[0.2em] text-[#1C1917]/70 dark:text-[#F0EBE1]/70 hover:text-[#8C4A2F] transition-colors duration-600 ease-out" href="#">Certification</a>
+<a class="font-['Outfit'] uppercase text-xs tracking-[0.2em] text-[#1C1917]/70 dark:text-[#F0EBE1]/70 hover:text-[#8C4A2F] transition-colors duration-600 ease-out" href="#">Presence</a>
+</div>
+<button class="bg-primary text-white px-8 py-3 font-['Outfit'] uppercase text-[10px] tracking-[0.3em] hover:bg-secondary transition-all duration-600 ease-out">
+            Apply for Partnership
+        </button>
+</nav>
+<!-- Section I: Hero -->
+<section class="relative h-screen w-full flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Luxury hair salon interior" class="w-full h-full object-cover scale-110 animate-slow-zoom" data-alt="Cinematic wide shot of a high-end minimalist hair salon with warm oak textures and soft atmospheric lighting at sunset" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9csXkAEy5GUYI0EeQv6Ktjny84z3v2rJ1UjPJPHrmISYDC9aQqOm3F0I_EmMcq5jEjoIVdqJ_p_ttlpmGARQQdkzV-oz4eUvTSXVdofsUiQDMMzBvQ0WlAf1zI_K3qUeFNHkardux-c91HxE29Po4DTRmBuB9WwQSeluW0Tp_KgnaKPJTvXoTNB6_FJOUpBiOLA2VYFJCsssuBtn4UHjbxB2v8deDuz3xWKeoILvpxQH9bCMUbiVhbfD5XllmDwn_hBGXTTG0V4Mv"/>
+<div class="absolute inset-0 bg-[#1C1917]/35"></div>
+</div>
+<div class="relative z-10 text-center px-6">
+<span class="roman-numeral text-white text-xl mb-8 block">I</span>
+<h1 class="font-headline italic text-white text-5xl md:text-8xl max-w-5xl mx-auto leading-[1.1] opacity-0 translate-y-10 animate-[fadeInUp_1.2s_ease-out_forwards]">
+                True Craftsmanship Cannot Be Mass Produced.
+            </h1>
+</div>
+<div class="absolute bottom-12 left-12 z-10 flex gap-12 text-white/80 opacity-0 animate-[fadeIn_1.5s_ease-out_0.5s_forwards]">
+<div>
+<p class="font-['Outfit'] text-[10px] uppercase tracking-[0.2em] mb-1">Scale</p>
+<p class="font-headline text-xl">500+ Salons</p>
+</div>
+<div>
+<p class="font-['Outfit'] text-[10px] uppercase tracking-[0.2em] mb-1">Reach</p>
+<p class="font-headline text-xl">45+ Cities</p>
+</div>
+<div>
+<p class="font-['Outfit'] text-[10px] uppercase tracking-[0.2em] mb-1">Purity</p>
+<p class="font-headline text-xl">100% Natural</p>
+</div>
+</div>
+<div class="absolute bottom-12 right-12 z-10 text-white/60 animate-bounce">
+<span class="material-symbols-outlined text-3xl" data-icon="expand_more">expand_more</span>
+</div>
+</section>
+<!-- Section II: The Statement -->
+<section class="bg-[#1C1917] py-[120px] relative linen-texture border-y border-[#8C4A2F]/20">
+<div class="container mx-auto px-12 text-center relative">
+<span class="roman-numeral text-[#F0EBE1] text-3xl absolute top-[-60px] left-0">II</span>
+<div class="max-w-4xl mx-auto">
+<h2 class="font-headline text-[#F0EBE1] text-4xl md:text-6xl mb-12 leading-tight">
+                    We do not supply products to salons.
+                </h2>
+<div class="w-24 h-[1px] bg-[#8C4A2F] mx-auto mb-12"></div>
+<p class="font-body text-[#F0EBE1]/70 text-xl max-w-2xl mx-auto leading-relaxed">
+                    We curate partnerships. Emilio Beaufort is a mark of absolute excellence, awarded only to those who master the delicate art of transformation through hair.
+                </p>
+</div>
+</div>
+</section>
+<!-- Section III: The Pillars -->
+<section class="py-32 bg-[#F0EBE1]">
+<div class="container mx-auto px-12">
+<div class="flex flex-col md:flex-row items-end justify-between mb-24">
+<div>
+<span class="roman-numeral text-3xl block mb-4">III</span>
+<h3 class="font-headline text-5xl italic">Foundation of the Atelier</h3>
+</div>
+<p class="font-body text-black/50 uppercase tracking-widest text-xs mt-6 md:mt-0">Built on Four Immutable Pillars</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-px bg-[#8C4A2F]/10">
+<div class="bg-[#F0EBE1] p-12 border-t border-[#8C4A2F] group hover:bg-[#F8F3E9] transition-colors duration-700">
+<span class="text-[10px] font-['Outfit'] uppercase tracking-[0.3em] text-[#8C4A2F] mb-8 block">I</span>
+<h4 class="font-headline text-2xl mb-6">Premium Hair</h4>
+<p class="text-black/60 leading-relaxed text-sm">Sourced ethically from singular donors, maintaining cuticle alignment for lifelong luster.</p>
+</div>
+<div class="bg-[#F0EBE1] p-12 border-t border-[#8C4A2F] group hover:bg-[#F8F3E9] transition-colors duration-700">
+<span class="text-[10px] font-['Outfit'] uppercase tracking-[0.3em] text-[#8C4A2F] mb-8 block">II</span>
+<h4 class="font-headline text-2xl mb-6">Brand Integration</h4>
+<p class="text-black/60 leading-relaxed text-sm">Comprehensive visual identity systems tailored to your salon's existing architecture.</p>
+</div>
+<div class="bg-[#F0EBE1] p-12 border-t border-[#8C4A2F] group hover:bg-[#F8F3E9] transition-colors duration-700">
+<span class="text-[10px] font-['Outfit'] uppercase tracking-[0.3em] text-[#8C4A2F] mb-8 block">III</span>
+<h4 class="font-headline text-2xl mb-6">Certification</h4>
+<p class="text-black/60 leading-relaxed text-sm">Rigorous training that transforms stylists into specialized hair extension artisans.</p>
+</div>
+<div class="bg-[#F0EBE1] p-12 border-t border-[#8C4A2F] group hover:bg-[#F8F3E9] transition-colors duration-700">
+<span class="text-[10px] font-['Outfit'] uppercase tracking-[0.3em] text-[#8C4A2F] mb-8 block">IV</span>
+<h4 class="font-headline text-2xl mb-6">Protected Territory</h4>
+<p class="text-black/60 leading-relaxed text-sm">Exclusivity guaranteed. We limit the number of partners per city to preserve prestige.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- NEW SECTION: The Atelier Studio (Visualizer) -->
+<section class="py-32 bg-[#1C1917] border-y border-[#8C4A2F]/20 relative linen-texture overflow-hidden" id="visualizer-section">
+<div class="container mx-auto px-12">
+<div class="mb-20 reveal-hidden" id="viz-header"><span class="roman-numeral text-[#8C4A2F] text-3xl block mb-4 italic font-bold">Global Product &amp; Certification House</span>
+<h3 class="font-headline text-[#F0EBE1] text-5xl mb-6">The Atelier Studio: Global Authority</h3>
+<p class="text-[#F0EBE1]/60 text-lg max-w-2xl font-light leading-relaxed">True craftsmanship cannot be mass produced. We do not supply products to salons. We build certified Emilio Beaufort partner locations through Product Mastercraft and rigorous certification.</p></div>
+<div class="flex flex-col lg:flex-row gap-16 items-start">
+<!-- Left: Salon Mirror -->
+<div class="w-full lg:w-[60%] sticky top-32 reveal-hidden" id="viz-mirror">
+<p class="text-[#8C4A2F] text-[10px] tracking-[0.4em] uppercase mb-4 font-bold">Professional Studio Workspace</p><div class="relative bg-[#2D2A26] rounded-[40px] p-8 border-[12px] border-[#3D3A36] shadow-2xl overflow-hidden aspect-[4/5] shimmer-effect">
+<!-- Watermark Logo -->
+<div class="absolute top-12 left-1/2 -translate-x-1/2 opacity-20 w-32 grayscale invert pointer-events-none">
+<img alt="Emilio Beaufort Logo" class="w-full" src="https://lh3.googleusercontent.com/aida/ADBb0uiW7ttPR6kCd-n13HGVdgcShiR4-C7qeV5uJ8PamH-jfU_TE4DT72QtZ09fkc0JfGiGGq1raeBn1n_UyyM-y0MKEndw1_IctH2ksC8vlkaFYlbBJaZ2GM8K3-vjvCCEtEF_rFDStbgBGfV0LT_oOE4yFnbmGZhsd4GHYwMZnrcOlHwxAzzaVqkZ5Bk_rB9XTHjX0JeK1lowIAxCM8MSTC5rfQIouEGlumEfqT_kyhzuO-sETZ-YMNAmKB9jcflBJPPfAjtLS-ZYlg"/>
+</div>
+<!-- Mirror reflection ground -->
+<div class="absolute inset-0 bg-gradient-to-b from-[#1C1917]/20 to-transparent"></div>
+<!-- Hair SVG Container -->
+<div class="relative h-full flex items-end justify-center">
+<!-- Silhouette -->
+<div class="absolute bottom-0 w-[80%] h-[80%] opacity-20 pointer-events-none">
+<svg class="w-full h-full" fill="#000" viewbox="0 0 400 500">
+<path d="M200 100c-40 0-70 30-70 70v330h140V170c0-40-30-70-70-70z"></path>
+<circle cx="200" cy="120" r="60"></circle>
+</svg>
+</div>
+<!-- Dynamic Hair Layers -->
+<svg class="w-[90%] h-full relative z-10 hair-transition" id="hair-canvas" viewbox="0 0 400 600">
+<defs>
+<lineargradient id="hair-gradient" x1="0%" x2="0%" y1="0%" y2="100%">
+<stop id="grad-start" offset="0%" style="stop-color:#4A3728;stop-opacity:1"></stop>
+<stop id="grad-end" offset="100%" style="stop-color:#8B4513;stop-opacity:1"></stop>
+</lineargradient>
+</defs>
+<path class="hair-transition" d="M120 150 Q200 120 280 150 L280 400 Q200 420 120 400 Z" fill="url(#hair-gradient)" id="hair-path"></path>
+</svg>
+</div>
+<!-- Dynamic Config Badge -->
+<div class="absolute bottom-8 left-8 liquid-glass px-6 py-3 rounded-full border border-[#8C4A2F]/30 backdrop-blur-md">
+<p class="font-['Outfit'] text-[10px] tracking-[0.2em] text-[#F0EBE1] uppercase" id="config-badge">18" • Espresso • Straight • Hand-Tied</p>
+</div>
+</div>
+</div>
+<!-- Right: Control Panels -->
+<div class="w-full lg:w-[40%] space-y-12 reveal-hidden" id="viz-controls">
+<!-- Shade Selection -->
+<div class="control-group stagger">
+<label class="font-headline text-[#F0EBE1] text-lg mb-6 block italic">Atelier Shades<!--"label-->
+<div class="grid grid-cols-4 gap-4" id="shade-picker">
+<!-- Swatches injected via JS -->
+</div>
+</label></div>
+<!-- Length Selection -->
+<div class="control-group stagger">
+<label class="font-headline text-[#F0EBE1] text-lg mb-6 block italic">Signature Length</label>
+<div class="flex flex-wrap gap-3" id="length-picker">
+<!-- Pills injected via JS -->
+</div>
+</div>
+<!-- Texture Selection -->
+<div class="control-group stagger">
+<label class="font-headline text-[#F0EBE1] text-lg mb-6 block italic">Natural Texture</label>
+<div class="grid grid-cols-2 gap-4" id="texture-picker">
+<!-- Cards injected via JS -->
+</div>
+</div>
+<!-- Method Selection -->
+<div class="control-group stagger">
+<label class="font-headline text-[#F0EBE1] text-lg mb-6 block italic">Application Method</label>
+<div class="space-y-3" id="method-picker">
+<!-- Radios injected via JS -->
+</div>
+</div>
+<!-- Summary Card -->
+<div class="bg-[#F0EBE1] p-8 shadow-2xl relative stagger" id="summary-card">
+<div class="flex justify-between items-start mb-6">
+<div>
+<h5 class="font-headline text-2xl mb-1">Your Configuration</h5>
+<p class="text-[10px] text-[#8C4A2F] tracking-[0.2em] uppercase">Bespoke Estimate</p>
+</div>
+<button class="text-[10px] tracking-widest text-black/40 hover:text-primary transition-colors" id="reset-btn">RESET</button>
+</div>
+<div class="space-y-4 mb-8 text-sm" id="summary-details">
+<!-- Summary details injected via JS -->
+</div>
+<button class="w-full bg-[#8C4A2F] text-white py-4 font-['Outfit'] uppercase text-xs tracking-[0.3em] hover:bg-black transition-colors duration-500">
+                            Book a Consultation
+                        </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section IV: Global Presence -->
+<section class="flex flex-col md:flex-row h-auto md:h-[819px]">
+<div class="w-full md:w-1/2 bg-[#1C1917] p-12 md:p-24 flex flex-col justify-center linen-texture relative border-r border-[#8C4A2F]/10">
+<span class="roman-numeral text-[#F0EBE1] text-3xl absolute top-12 left-12">IV</span>
+<div class="space-y-16">
+<div>
+<h5 class="font-headline text-[#F0EBE1] text-7xl md:text-9xl mb-2">500<span class="text-[#8C4A2F]">+</span></h5>
+<p class="text-white/40 uppercase tracking-[0.4em] text-[10px]">Elite Global Partners</p>
+</div>
+<div>
+<h5 class="font-headline text-[#F0EBE1] text-7xl md:text-9xl mb-2">45<span class="text-[#8C4A2F]">+</span></h5>
+<p class="text-white/40 uppercase tracking-[0.4em] text-[10px]">European &amp; Asian Hubs</p>
+</div>
+</div>
+</div>
+<div class="w-full md:w-1/2 bg-[#F0EBE1] p-12 md:p-24 flex flex-col justify-center">
+<div class="max-w-md">
+<h3 class="font-headline text-4xl mb-8">Upholding the European Standard</h3>
+<p class="text-black/70 mb-12 leading-relaxed italic">
+                    "From the streets of Paris to the boutiques of London, our partner salons represent the pinnacle of luxury hair care. Each salon is audited bi-annually to ensure the Emilio Beaufort ethos is maintained."
+                </p>
+<a class="group inline-flex items-center gap-4 text-[#8C4A2F] uppercase text-[11px] tracking-[0.3em] font-bold" href="#">
+                    See the Partnership Program 
+                    <span class="material-symbols-outlined transition-transform duration-500 group-hover:translate-x-2" data-icon="arrow_right_alt">arrow_right_alt</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Section V: Problem/Solution -->
+<section class="py-32 container mx-auto px-12">
+<div class="mb-12">
+<span class="roman-numeral text-3xl">V</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-24 items-center">
+<div>
+<h3 class="font-headline text-5xl mb-12">The Crisis of Craft</h3>
+<p class="text-xl mb-12 text-black/80 font-light">Most salons operate without authority, diluting their brand with generic products.</p>
+<ul class="space-y-8">
+<li class="flex gap-4">
+<span class="h-px w-8 bg-[#8C4A2F] mt-3"></span>
+<p class="text-sm text-black/60 uppercase tracking-widest">Generic supply chains and mixed-grade hair</p>
+</li>
+<li class="flex gap-4">
+<span class="h-px w-8 bg-[#8C4A2F] mt-3"></span>
+<p class="text-sm text-black/60 uppercase tracking-widest">Stylists lacking specialized certification</p>
+</li>
+<li class="flex gap-4">
+<span class="h-px w-8 bg-[#8C4A2F] mt-3"></span>
+<p class="text-sm text-black/60 uppercase tracking-widest">Oversaturated markets destroying salon premiums</p>
+</li>
+</ul>
+</div>
+<div class="bg-[#1C1917] p-12 md:p-20 linen-texture shadow-2xl relative">
+<div class="absolute top-0 right-0 p-8">
+<span class="material-symbols-outlined text-[#8C4A2F] text-4xl" data-icon="verified_user">verified_user</span>
+</div>
+<h4 class="text-[#F0EBE1] font-headline text-3xl mb-8 italic">The Beaufort Solution</h4>
+<div class="space-y-8">
+<div class="pb-8 border-b border-[#8C4A2F]/20">
+<p class="text-white uppercase tracking-widest text-[10px] mb-2">Direct Sourcing</p>
+<p class="text-[#F0EBE1]/60 text-sm">100% traceble hair from sustainable sources in Europe.</p>
+</div>
+<div class="pb-8 border-b border-[#8C4A2F]/20">
+<p class="text-white uppercase tracking-widest text-[10px] mb-2">Artisan Academy</p>
+<p class="text-[#F0EBE1]/60 text-sm">Mastery courses in application, blending, and texture matching.</p>
+</div>
+<div class="pb-8 border-b border-[#8C4A2F]/20">
+<p class="text-white uppercase tracking-widest text-[10px] mb-2">Market Protection</p>
+<p class="text-[#F0EBE1]/60 text-sm">Geometric mapping ensures zero competition within your radius.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section VI: Partner Voices -->
+<section class="bg-[#1C1917] py-32 overflow-hidden relative border-t border-[#8C4A2F]/20">
+<div class="container mx-auto px-12 relative z-10">
+<span class="roman-numeral text-[#F0EBE1] text-3xl block mb-4">VI</span>
+<h3 class="font-headline text-[#F0EBE1] text-5xl italic mb-24">Voices of the Partner</h3>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="liquid-glass p-12 group transition-all duration-700 hover:border-[#8C4A2F]/40">
+<span class="material-symbols-outlined text-[#8C4A2F] mb-8" data-icon="format_quote" data-weight="fill">format_quote</span>
+<p class="text-[#F0EBE1]/80 text-lg mb-12 italic leading-relaxed">
+                        "Joining Emilio Beaufort wasn't just a supplier change; it was an identity shift. Our revenue tripled once we were certified."
+                    </p>
+<div>
+<p class="text-[#F0EBE1] font-headline">Elena Vasari</p>
+<p class="text-[#8C4A2F] text-[10px] uppercase tracking-widest">Milan Boutique Salon</p>
+</div>
+</div>
+<div class="liquid-glass p-12 group transition-all duration-700 hover:border-[#8C4A2F]/40">
+<span class="material-symbols-outlined text-[#8C4A2F] mb-8" data-icon="format_quote" data-weight="fill">format_quote</span>
+<p class="text-[#F0EBE1]/80 text-lg mb-12 italic leading-relaxed">
+                        "The texture matching is unparalleled. My clients can no longer tell where their hair ends and the extensions begin."
+                    </p>
+<div>
+<p class="text-[#F0EBE1] font-headline">Julian Thorne</p>
+<p class="text-[#8C4A2F] text-[10px] uppercase tracking-widest">Mayfair London</p>
+</div>
+</div>
+<div class="liquid-glass p-12 group transition-all duration-700 hover:border-[#8C4A2F]/40">
+<span class="material-symbols-outlined text-[#8C4A2F] mb-8" data-icon="format_quote" data-weight="fill">format_quote</span>
+<p class="text-[#F0EBE1]/80 text-lg mb-12 italic leading-relaxed">
+                        "The territory protection is real. I am the only Beaufort partner in this district, and it has made us the destination."
+                    </p>
+<div>
+<p class="text-[#F0EBE1] font-headline">Sophia Chen</p>
+<p class="text-[#8C4A2F] text-[10px] uppercase tracking-widest">Central Hong Kong</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section VII: The Closing Gate -->
+<section class="h-screen bg-[#1C1917] flex flex-col items-center justify-center text-center px-12 relative linen-texture overflow-hidden">
+<div class="absolute inset-0 opacity-20 pointer-events-none">
+<img alt="Silky smooth hair detail" class="w-full h-full object-cover mix-blend-overlay" data-alt="Abstract macro shot of flowing silky hair with warm copper and terracotta highlights on a dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcjXGupjfFOhaU5YLEXybfFa3we9qX0SIUMzBja3hSqHDEICxsMf8gaEuNvWymOBHmHatHREjqOOXa4UZbmeFdJizf_3SzXbPU3OUU2gLGNPZzaWUrNkCla1aDLJJVxsooBjMrUlZ_osVmQHorpeYlk0YHxR4GiTPwaYDcZ-uxWPSiVWqGbbB4XeU1P5TY69-Ocn68jcX6ssJHmmbqCTNXsuFbdWYRKHKtQfXxY85IYUv2QGpboXHbEaJazXyMdOCEJypMeyG3IRvm"/>
+</div>
+<div class="relative z-10 max-w-4xl">
+<span class="roman-numeral text-[#F0EBE1] text-4xl block mb-12">VII</span>
+<h2 class="font-headline text-[#F0EBE1] text-5xl md:text-8xl italic mb-16 leading-tight">
+                Not every salon becomes Emilio Beaufort.
+            </h2>
+<p class="text-[#F0EBE1]/50 text-xl mb-16 max-w-2xl mx-auto font-light">
+                We are currently reviewing applications for the 2025 cohort. If your salon values craftsmanship above all, we invite you to apply.
+            </p>
+<button class="relative overflow-hidden px-16 py-6 group bg-primary text-white border border-[#8C4A2F]/50 transition-all duration-700">
+<span class="relative z-10 font-['Outfit'] uppercase text-xs tracking-[0.4em] font-bold">Apply for Partnership</span>
+<div class="absolute inset-0 translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-1000 bg-gradient-to-r from-transparent via-white/20 to-transparent skew-x-12"></div>
+</button>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-[#1C1917] border-t border-[#8C4A2F]/10 pt-20 pb-12">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 px-12 py-20 max-w-7xl mx-auto items-start">
+<div>
+<div class="font-['Libre_Baskerville'] text-[#F0EBE1] text-2xl mb-8">Emilio Beaufort</div>
+<p class="font-['Outfit'] text-sm tracking-wide text-[#F0EBE1]/60 leading-relaxed max-w-xs">
+                    European Atelier for premium hair extension certifications and partner salon branding.
+                </p>
+</div>
+<div class="grid grid-cols-2 gap-8">
+<div>
+<h6 class="text-[#8C4A2F] text-[10px] uppercase tracking-[0.3em] mb-6">Explore</h6>
+<ul class="space-y-4">
+<li><a class="text-[#F0EBE1]/50 hover:text-[#F0EBE1] transition-colors duration-600 text-sm" href="#">The Heritage</a></li>
+<li><a class="text-[#F0EBE1]/50 hover:text-[#F0EBE1] transition-colors duration-600 text-sm" href="#">Certification Guide</a></li>
+<li><a class="text-[#F0EBE1]/50 hover:text-[#F0EBE1] transition-colors duration-600 text-sm" href="#">Find a Salon</a></li>
+</ul>
+</div>
+<div>
+<h6 class="text-[#8C4A2F] text-[10px] uppercase tracking-[0.3em] mb-6">Partners</h6>
+<ul class="space-y-4">
+<li><a class="text-[#F0EBE1]/50 hover:text-[#F0EBE1] transition-colors duration-600 text-sm" href="#">Member Portal</a></li>
+<li><a class="text-[#F0EBE1]/50 hover:text-[#F0EBE1] transition-colors duration-600 text-sm" href="#">Ordering System</a></li>
+<li><a class="text-[#F0EBE1]/50 hover:text-[#F0EBE1] transition-colors duration-600 text-sm" href="#">Marketing Kit</a></li>
+</ul>
+</div>
+</div>
+<div class="flex flex-col md:items-end">
+<h6 class="text-[#8C4A2F] text-[10px] uppercase tracking-[0.3em] mb-6">Newsletter</h6>
+<div class="w-full max-w-sm relative group">
+<input class="w-full bg-transparent border-b border-[#8C4A2F]/30 pb-4 text-[#F0EBE1] focus:outline-none focus:border-[#8C4A2F] transition-all duration-700 text-xs tracking-widest placeholder:text-[#F0EBE1]/20" placeholder="YOUR EMAIL ADDRESS" type="email"/>
+<button class="absolute right-0 bottom-4 text-[#8C4A2F] group-hover:translate-x-2 transition-transform duration-500">
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<div class="container mx-auto px-12 border-t border-[#8C4A2F]/5 pt-8 mt-12 flex flex-col md:flex-row justify-between items-center">
+<p class="font-['Outfit'] text-[10px] tracking-widest text-[#F0EBE1]/30 mb-4 md:mb-0">© 2024 EMILIO BEAUFORT. ALL RIGHTS RESERVED.</p>
+<div class="flex gap-8">
+<a class="text-[#F0EBE1]/30 hover:text-[#F0EBE1] text-[10px] tracking-widest transition-colors duration-600" href="#">PRIVACY POLICY</a>
+<a class="text-[#F0EBE1]/30 hover:text-[#F0EBE1] text-[10px] tracking-widest transition-colors duration-600" href="#">TERMS OF SERVICE</a>
+<a class="text-[#F0EBE1]/30 hover:text-[#F0EBE1] text-[10px] tracking-widest transition-colors duration-600" href="#">IMPRINT</a>
+</div>
+</div>
+</footer>
+<script>
+        // Visualizer Data - Enhanced with complex hair gradients
+        const shades = [
+            { name: 'Natural Black', colors: ['#0A0A0A', '#1A1A1A', '#2D2A26'], gradient: 'radial-gradient(circle at 30% 30%, #2D2A26 0%, #0A0A0A 100%)' },
+            { name: 'Soft Black', colors: ['#1C1917', '#2D2A26', '#3D3A36'], gradient: 'linear-gradient(135deg, #1C1917 0%, #3D3A36 50%, #1C1917 100%)' },
+            { name: 'Espresso Root', colors: ['#2D2A26', '#3A2C23', '#1C1917'], gradient: 'radial-gradient(circle at center, #3A2C23 0%, #1C1917 100%)' },
+            { name: 'Deep Mocha', colors: ['#3A2C23', '#4A3728', '#2D2A26'], gradient: 'linear-gradient(180deg, #4A3728 0%, #3A2C23 100%)' },
+            { name: 'Dark Honey', colors: ['#634B35', '#7F6244', '#4A3728'], gradient: 'radial-gradient(circle at 70% 30%, #7F6244 0%, #4A3728 100%)' },
+            { name: 'Chestnut', colors: ['#533023', '#6F4130', '#3D251E'], gradient: 'linear-gradient(135deg, #6F4130 0%, #3D251E 100%)' },
+            { name: 'Auburn Glow', colors: ['#8C4A2F', '#A65A3F', '#6F331A'], gradient: 'radial-gradient(circle at 30% 30%, #A65A3F 0%, #6F331A 100%)' },
+            { name: 'Copper Melt', colors: ['#B86B4E', '#D18165', '#8C4A2F'], gradient: 'linear-gradient(to bottom, #D18165, #B86B4E, #8C4A2F)' },
+            { name: 'Sand Balayage', colors: ['#3A2C23', '#CDBA9A', '#E2D1B3'], gradient: 'linear-gradient(135deg, #3A2C23 0%, #CDBA9A 60%, #E2D1B3 100%)' },
+            { name: 'Champagne Ombre', colors: ['#4A3728', '#DED0B6', '#F0EBE1'], gradient: 'linear-gradient(180deg, #4A3728 0%, #DED0B6 70%, #F0EBE1 100%)' },
+            { name: 'Ash Blonde', colors: ['#808080', '#A0A0A0', '#C0C0C0'], gradient: 'radial-gradient(circle, #C0C0C0 0%, #808080 100%)' },
+            { name: 'Icy Platinum', colors: ['#F5F5F5', '#E0E0E0', '#FFFFFF'], gradient: 'linear-gradient(135deg, #FFFFFF 0%, #E0E0E0 100%)' },
+            { name: 'Nordic Sun', colors: ['#B8860B', '#F0E68C', '#DAA520'], gradient: 'radial-gradient(circle at 50% 20%, #F0E68C 0%, #B8860B 100%)' },
+            { name: 'Rosewood', colors: ['#5B3E31', '#7D5C4C', '#4A3228'], gradient: 'linear-gradient(to right, #4A3228, #7D5C4C, #4A3228)' },
+            { name: 'Caramel Blend', colors: ['#2D2A26', '#8B4513', '#D2691E'], gradient: 'linear-gradient(135deg, #2D2A26 0%, #8B4513 50%, #D2691E 100%)' },
+            { name: 'Deep Ebony', colors: ['#050505', '#0A0A0A', '#111111'], gradient: 'radial-gradient(circle, #111111 0%, #050505 100%)' }
+        ];
+
+        const lengths = [
+            { value: '12"', scale: 0.7 },
+            { value: '16"', scale: 0.8 },
+            { value: '18"', scale: 1.0 },
+            { value: '22"', scale: 1.2 },
+            { value: '24"', scale: 1.3 },
+            { value: '28"', scale: 1.5 }
+        ];
+
+        const textures = [
+            { name: 'Straight', path: 'M120 150 Q200 120 280 150 L280 400 Q200 420 120 400 Z' },
+            { name: 'Body Wave', path: 'M120 150 Q200 120 280 150 C290 200 270 250 280 300 C290 350 270 400 280 450 Q200 470 120 450 C130 400 110 350 120 300 C130 250 110 200 120 150' },
+            { name: 'Loose Curl', path: 'M120 150 Q200 120 280 150 C310 200 250 250 280 300 C310 350 250 400 280 450 Q200 480 120 450 C90 400 150 350 120 300 C90 250 150 200 120 150' },
+            { name: 'Kinky Curly', path: 'M120 150 Q200 120 280 150 C320 180 240 210 280 240 C320 270 240 300 280 330 C320 360 240 390 280 420 Q200 450 120 420 C80 390 160 360 120 330 C80 300 160 270 120 240 C80 210 160 180 120 150' }
+        ];
+
+        const methods = ['Hand-Tied Mastercraft', 'Certified Keratin Fusion', 'I-Tip Micro Authority', 'Tape-In Luxe Studio'];
+
+        // State
+        let config = {
+            shade: shades[0],
+            length: lengths[2],
+            texture: textures[0],
+            method: methods[0]
+        };
+
+        // UI Injection
+        function initUI() {
+            const shadePicker = document.getElementById('shade-picker');
+            shadePicker.innerHTML = ''; // Clear for reset
+            shades.forEach((s, idx) => {
+                const btn = document.createElement('button');
+                btn.className = `w-full aspect-square rounded-full border-2 border-transparent hover:border-[#8C4A2F] transition-all duration-300 overflow-hidden shadow-inner ${idx === 0 ? 'border-[#8C4A2F]' : ''}`;
+                btn.style.background = s.gradient;
+                btn.title = s.name;
+                btn.onclick = () => updateConfig('shade', s, btn);
+                shadePicker.appendChild(btn);
+            });
+
+            const lengthPicker = document.getElementById('length-picker');
+            lengthPicker.innerHTML = '';
+            lengths.forEach((l, idx) => {
+                const btn = document.createElement('button');
+                btn.className = `px-6 py-2 rounded-full border border-[#F0EBE1]/10 text-[10px] tracking-widest uppercase transition-all duration-300 ${idx === 2 ? 'bg-[#8C4A2F] text-white border-[#8C4A2F]' : 'text-[#F0EBE1]/60 hover:text-white hover:border-[#F0EBE1]/40'}`;
+                btn.innerText = l.value;
+                btn.onclick = () => updateConfig('length', l, btn);
+                lengthPicker.appendChild(btn);
+            });
+
+            const texturePicker = document.getElementById('texture-picker');
+            texturePicker.innerHTML = '';
+            textures.forEach((t, idx) => {
+                const btn = document.createElement('button');
+                btn.className = `p-6 border border-[#F0EBE1]/10 rounded-xl transition-all duration-500 text-left group ${idx === 0 ? 'bg-[#8C4A2F]/10 border-[#8C4A2F]/40' : 'hover:bg-[#F0EBE1]/5'}`;
+                btn.innerHTML = `
+                    <span class="text-[#8C4A2F] text-[10px] uppercase tracking-widest block mb-2">Certified ${idx+1}</span>
+<h6 class="text-[#F0EBE1] font-headline">${t.name}</h6>
+                `;
+                btn.onclick = () => updateConfig('texture', t, btn);
+                texturePicker.appendChild(btn);
+            });
+
+            const methodPicker = document.getElementById('method-picker');
+            methodPicker.innerHTML = '';
+            methods.forEach((m, idx) => {
+                const div = document.createElement('div');
+                div.className = `flex items-center gap-4 group cursor-pointer`;
+                div.innerHTML = `
+                    <div class="w-4 h-4 rounded-full border border-[#8C4A2F] flex items-center justify-center transition-all ${idx === 0 ? 'bg-[#8C4A2F]' : ''}">
+<div class="w-1.5 h-1.5 rounded-full bg-white opacity-0 ${idx === 0 ? 'opacity-100' : ''}"></div>
+</div>
+<span class="text-[#F0EBE1]/60 text-xs tracking-widest uppercase group-hover:text-white transition-colors">${m}</span>
+                `;
+                div.onclick = () => updateConfig('method', m, div);
+                methodPicker.appendChild(div);
+            });
+
+            updateVisuals();
+        }
+
+        function updateConfig(type, value, el) {
+            config[type] = value;
+            
+            if (el) {
+                const parent = el.parentElement;
+                if (type === 'shade') {
+                    parent.querySelectorAll('button').forEach(b => b.classList.remove('border-[#8C4A2F]'));
+                    el.classList.add('border-[#8C4A2F]');
+                } else if (type === 'length') {
+                    parent.querySelectorAll('button').forEach(b => {
+                        b.classList.remove('bg-[#8C4A2F]', 'text-white', 'border-[#8C4A2F]');
+                        b.classList.add('text-[#F0EBE1]/60');
+                    });
+                    el.classList.add('bg-[#8C4A2F]', 'text-white', 'border-[#8C4A2F]');
+                    el.classList.remove('text-[#F0EBE1]/60');
+                } else if (type === 'texture') {
+                    parent.querySelectorAll('button').forEach(b => b.classList.remove('bg-[#8C4A2F]/10', 'border-[#8C4A2F]/40'));
+                    el.classList.add('bg-[#8C4A2F]/10', 'border-[#8C4A2F]/40');
+                } else if (type === 'method') {
+                    parent.querySelectorAll('.w-4').forEach(d => d.classList.remove('bg-[#8C4A2F]'));
+                    parent.querySelectorAll('.w-1\\.5').forEach(d => d.classList.add('opacity-0'));
+                    el.querySelector('.w-4').classList.add('bg-[#8C4A2F]');
+                    el.querySelector('.w-1\\.5').classList.remove('opacity-0');
+                }
+            }
+
+            updateVisuals();
+        }
+
+        function updateVisuals() {
+            const path = document.getElementById('hair-path');
+            const gradStart = document.getElementById('grad-start');
+            const gradEnd = document.getElementById('grad-end');
+            const canvas = document.getElementById('hair-canvas');
+
+            gradStart.style.stopColor = config.shade.colors[0];
+            gradEnd.style.stopColor = config.shade.colors[1];
+            
+            path.setAttribute('d', config.texture.path);
+            canvas.style.transform = `scaleY(${config.length.scale})`;
+
+            document.getElementById('config-badge').innerText = `${config.length.value} • ${config.shade.name} • ${config.texture.name} • ${config.method}`;
+
+            const summaryDetails = document.getElementById('summary-details');
+            summaryDetails.innerHTML = `
+                <div class="flex justify-between pb-2 border-b border-black/5">
+<span class="text-black/40">Certified Shade</span>
+<span class="font-medium">${config.shade.name}</span>
+</div>
+<div class="flex justify-between pb-2 border-b border-black/5">
+<span class="text-black/40">Length</span>
+<span class="font-medium">${config.length.value} Mastercraft Cut</span>
+</div>
+<div class="flex justify-between pb-2 border-b border-black/5">
+<span class="text-black/40">Pattern</span>
+<span class="font-medium">${config.texture.name} Global Standard</span>
+</div>
+<div class="flex justify-between">
+<span class="text-black/40">Certified Partner System</span>
+<span class="font-medium">${config.method}</span>
+</div>
+            `;
+        }</script>
+<style>
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        @keyframes slow-zoom {
+            from { transform: scale(1.1); }
+            to { transform: scale(1); }
+        }
+        .animate-slow-zoom {
+            animation: slow-zoom 20s ease-out forwards;
+        }
+    </style>
+</body></html>

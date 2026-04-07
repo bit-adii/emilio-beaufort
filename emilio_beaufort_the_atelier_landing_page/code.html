@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Emilio Beaufort | European Atelier Realism</title>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&amp;family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Outfit:wght@100..900&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-error": "#ffffff",
+                    "surface-container-high": "#ede8de",
+                    "on-tertiary-fixed-variant": "#4a4643",
+                    "inverse-surface": "#32302a",
+                    "secondary-fixed": "#ffdbcd",
+                    "tertiary": "#484441",
+                    "on-tertiary-fixed": "#1e1b19",
+                    "tertiary-fixed-dim": "#ccc5c2",
+                    "error-container": "#ffdad6",
+                    "primary-fixed": "#ffdbce",
+                    "secondary-container": "#fdaa87",
+                    "on-surface": "#1d1c16",
+                    "on-secondary": "#ffffff",
+                    "surface-bright": "#fef9ef",
+                    "on-surface-variant": "#53433d",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-variant": "#e7e2d8",
+                    "inverse-primary": "#ffb599",
+                    "primary-fixed-dim": "#ffb599",
+                    "on-tertiary": "#ffffff",
+                    "surface-container": "#f2ede3",
+                    "primary-container": "#8c4a2f",
+                    "outline-variant": "#d9c2ba",
+                    "error": "#ba1a1a",
+                    "surface-tint": "#8f4c31",
+                    "tertiary-fixed": "#e9e1dd",
+                    "on-secondary-fixed": "#360f00",
+                    "on-secondary-fixed-variant": "#70371c",
+                    "primary": "#6f331a",
+                    "on-tertiary-container": "#dbd3d0",
+                    "on-secondary-container": "#783c21",
+                    "surface-container-low": "#f8f3e9",
+                    "surface-container-highest": "#e7e2d8",
+                    "secondary": "#8d4d31",
+                    "on-primary-container": "#ffc9b5",
+                    "on-error-container": "#93000a",
+                    "on-primary-fixed-variant": "#72361c",
+                    "inverse-on-surface": "#f5f0e6",
+                    "secondary-fixed-dim": "#ffb597",
+                    "tertiary-container": "#605b58",
+                    "outline": "#86736c",
+                    "background": "#fef9ef",
+                    "surface-dim": "#dedad0",
+                    "on-primary-fixed": "#370e00",
+                    "surface": "#fef9ef",
+                    "on-primary": "#ffffff",
+                    "on-background": "#1d1c16"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Newsreader", "serif"],
+                    "body": ["Manrope", "sans-serif"],
+                    "label": ["Manrope", "sans-serif"],
+                    "serif-display": ["Libre Baskerville", "serif"],
+                    "sans-modern": ["Outfit", "sans-serif"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-grain {
+            position: relative;
+        }
+        .glass-grain::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 9999;
+            opacity: 0.05;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+        }
+        .linen-texture {
+            background-image: repeating-linear-gradient(45deg, rgba(255,255,255, 0.02) 0px, rgba(255,255,255, 0.02) 1px, transparent 1px, transparent 2px);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body glass-grain">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#F0EBE1]/90 backdrop-blur-md transition-all duration-700 ease-out shadow-[0_10px_40px_-15px_rgba(140,74,47,0.08)]">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-10 h-20">
+<div class="flex items-center gap-12">
+<img alt="Emilio Beaufort Logo" class="h-10 opacity-90 hover:opacity-100 transition-all duration-700 cursor-pointer" data-alt="minimalist logo for high-end luxury brand Emilio Beaufort with elegant serif typography and clean lines" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfJJjXDPIv4wv7zxFcHrjWhcEJFxhNXaQLrC_FYqZKO39xLJbaLZAzO2X0tAEXJR9EMZdFf4P2pc8p_3Ee2pKrC_uI8z-wA7Vmz6BI87WLglEMXiAMCGuZ76BRi5enPlMnmPAsrwltq9RwYtrYQNtc4vOMNDF1I3ddoWwrTY7QMu65UiFmWgNbFZS3NV--M97OcccFoXdqw1FGjSTJhmSqdVpIQpm14X8Z8e3xjMSmEderlRzWLDeBlbN_c5ug5EEmxrKK1WR1tWgX"/>
+<div class="hidden md:flex gap-8 font-['Newsreader'] tracking-tight text-lg">
+<a class="text-[#8C4A2F] border-b border-[#8C4A2F]/30 pb-1 transition-all duration-700 ease-out cursor-pointer" href="#">Heritage</a>
+<a class="text-[#1C1917] opacity-80 hover:text-[#8C4A2F] hover:opacity-100 transition-all duration-700 ease-out cursor-pointer" href="#">Methodology</a>
+<a class="text-[#1C1917] opacity-80 hover:text-[#8C4A2F] hover:opacity-100 transition-all duration-700 ease-out cursor-pointer" href="#">Certification</a>
+<a class="text-[#1C1917] opacity-80 hover:text-[#8C4A2F] hover:opacity-100 transition-all duration-700 ease-out cursor-pointer" href="#">Presence</a>
+</div>
+</div>
+<button class="bg-[#8C4A2F] text-[#F0EBE1] px-6 py-2.5 rounded-sm font-sans-modern text-sm uppercase tracking-widest hover:bg-[#C47A5A] transition-all duration-700 ease-out">
+                Apply for Partnership
+            </button>
+</div>
+</nav>
+<main>
+<!-- Section 1: Hero -->
+<section class="relative min-h-screen flex items-center pt-20 overflow-hidden bg-surface">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-60 mix-blend-multiply" data-alt="atmospheric luxury hair atelier with warm lighting, vintage wooden furniture, and sophisticated tool displays on parchment walls" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcxKiUiPvrs-v-6l446UEF7SvSc_ljY8N2FObrINV05P1oKFGKVueRnlQAzUaQxnp3gyOAC2PbksXQbx71K8e_DquAG99-E-GWYKJtBfxr613EHxaPIumRMqBwWzyhVwzUoMr8nWGVsqALVtozYnW1yOEi7UtfxmSGdo_ISarYpd0CEQeazZya7VDj6EkeeuPcjEH2QK4-uNOEkCXWv3cIkhqnmuzwpJvLA9qOX1VxebgQ-2jnstCNFSGU7u8Mb-6fQYhwdf0Nzr1K"/>
+<div class="absolute inset-0 bg-gradient-to-r from-surface via-surface/40 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-10 w-full">
+<div class="max-w-3xl">
+<span class="font-sans-modern text-xs uppercase tracking-[0.3em] text-primary mb-8 block">Est. European Excellence</span>
+<h1 class="text-7xl md:text-9xl font-serif-display italic leading-tight text-on-surface mb-6">
+                        Emilio Beaufort
+                    </h1>
+<p class="text-2xl md:text-3xl font-headline font-light italic text-on-surface-variant mb-12 max-w-xl">
+                        True Craftsmanship Cannot Be Mass Produced
+                    </p>
+<div class="flex gap-16 items-start mt-20">
+<div class="border-l border-primary/20 pl-6">
+<span class="block text-4xl font-headline text-primary">500+</span>
+<span class="text-xs font-sans-modern uppercase tracking-widest opacity-60">Partner Salons</span>
+</div>
+<div class="border-l border-primary/20 pl-6">
+<span class="block text-4xl font-headline text-primary">45+</span>
+<span class="text-xs font-sans-modern uppercase tracking-widest opacity-60">Cities Globally</span>
+</div>
+</div>
+</div>
+</div>
+<div class="absolute bottom-10 right-10 flex items-center gap-4 text-xs font-sans-modern tracking-[0.2em] uppercase opacity-40">
+<span>Scroll to descend</span>
+<span class="material-symbols-outlined text-sm">expand_more</span>
+</div>
+</section>
+<!-- Section 2: The Statement -->
+<section class="bg-[#1C1917] text-[#F0EBE1] py-32 linen-texture overflow-hidden">
+<div class="max-w-7xl mx-auto px-10 flex flex-col md:flex-row gap-20 items-center">
+<div class="w-full md:w-1/2">
+<h2 class="text-xs font-sans-modern uppercase tracking-[0.4em] text-[#C47A5A] mb-12">The Manifesto</h2>
+<p class="text-4xl md:text-6xl font-headline leading-[1.1] italic">
+                        "We do not supply products to salons. We integrate a <span class="text-[#C47A5A]">legacy</span> into your creative space."
+                    </p>
+</div>
+<div class="w-full md:w-1/2 space-y-8 font-body font-light text-lg opacity-80 leading-relaxed">
+<p>Unlike the industrial machinery of modern cosmetic giants, Emilio Beaufort operates as a closed ecosystem. Our formulations are the result of three decades of whispered chemistry, developed in our own labs in France and Italy.</p>
+<p>To carry the brand is to accept a standard of service that borders on the ritualistic. We do not sell; we select.</p>
+</div>
+</div>
+</section>
+<!-- Section 3: The Pillars -->
+<section class="bg-surface py-32">
+<div class="max-w-7xl mx-auto px-10">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-1px bg-outline-variant/10">
+<!-- Pillar 1 -->
+<div class="bg-surface p-12 group hover:bg-surface-container-low transition-all duration-700">
+<span class="material-symbols-outlined text-primary mb-8 text-3xl">temple_hindu</span>
+<h3 class="font-sans-modern text-lg font-medium mb-4 uppercase tracking-wider text-on-surface">Premium Hair</h3>
+<p class="text-sm font-body text-on-surface-variant leading-relaxed opacity-0 group-hover:opacity-100 transition-opacity duration-700">Responsibly sourced, ethically processed, and meticulously graded for the world's most discerning stylists.</p>
+</div>
+<!-- Pillar 2 -->
+<div class="bg-surface p-12 group hover:bg-surface-container-low transition-all duration-700">
+<span class="material-symbols-outlined text-primary mb-8 text-3xl">handshake</span>
+<h3 class="font-sans-modern text-lg font-medium mb-4 uppercase tracking-wider text-on-surface">Brand Integration</h3>
+<p class="text-sm font-body text-on-surface-variant leading-relaxed opacity-0 group-hover:opacity-100 transition-opacity duration-700">We don't just ship boxes; we transform your physical space and digital presence to match our prestige.</p>
+</div>
+<!-- Pillar 3 -->
+<div class="bg-surface p-12 group hover:bg-surface-container-low transition-all duration-700">
+<span class="material-symbols-outlined text-primary mb-8 text-3xl">verified</span>
+<h3 class="font-sans-modern text-lg font-medium mb-4 uppercase tracking-wider text-on-surface">Certification</h3>
+<p class="text-sm font-body text-on-surface-variant leading-relaxed opacity-0 group-hover:opacity-100 transition-opacity duration-700">A rigorous training program for your staff, ensuring the Beaufort technique is executed to perfection.</p>
+</div>
+<!-- Pillar 4 -->
+<div class="bg-surface p-12 group hover:bg-surface-container-low transition-all duration-700">
+<span class="material-symbols-outlined text-primary mb-8 text-3xl">shield</span>
+<h3 class="font-sans-modern text-lg font-medium mb-4 uppercase tracking-wider text-on-surface">Protected Territory</h3>
+<p class="text-sm font-body text-on-surface-variant leading-relaxed opacity-0 group-hover:opacity-100 transition-opacity duration-700">Exclusivity is our core promise. We guarantee geographical distance between partner salons.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 4: The Atelier Studio -->
+<section class="bg-surface-container-low py-32 overflow-hidden">
+<div class="max-w-7xl mx-auto px-10">
+<div class="relative aspect-[21/9] w-full bg-[#1C1917] overflow-hidden group">
+<img class="w-full h-full object-cover opacity-80 transition-transform duration-[2000ms] group-hover:scale-105" data-alt="close-up of silky high-quality hair textures in various natural shades of chestnut and blonde illuminated by soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVMqWdWVUC405eRwEQFjxL2FjD6ZWaaGNi_SVJTmWGg-t3hiczLT_LMt0qP0R7xtMvAwGX_mrkEehPZPEhHqeGesevHPQe8vTI0RNi1AUQ-tzo928GwTth4D-VqCoLKP-SauYGNdOYG0ZcVV7sd_V49qGqYxdTNGTksMFyxhbKHXpvmE-WTGdf3rDYziD2x3SKwTgowpH30cesPowz8JqsF0lAmVdgq5QY5NIQ6EmZ2qMD3ntbZwo6ORZHfHTOOOiaJPOsO7-Wj-Or"/>
+<div class="absolute inset-0 bg-black/20 flex flex-col justify-center items-center text-center p-10">
+<h2 class="text-white font-serif-display text-5xl italic mb-6">The Atelier Studio</h2>
+<p class="text-[#F0EBE1]/80 font-sans-modern tracking-[0.2em] uppercase text-sm mb-8">Explore before you experience.</p>
+<button class="border border-white/30 text-white px-10 py-3 font-sans-modern text-xs uppercase tracking-widest hover:bg-white hover:text-[#1C1917] transition-all duration-700">
+                            Launch Visualizer
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 5: Global Presence -->
+<section class="py-32 bg-surface">
+<div class="max-w-7xl mx-auto px-10 flex flex-col md:flex-row gap-20 items-center">
+<div class="w-full md:w-1/2">
+<div class="relative">
+<div class="absolute -top-10 -left-10 w-40 h-40 border-l border-t border-primary/20"></div>
+<img class="w-full grayscale brightness-90 contrast-110" data-alt="elegant architectural view of a classical European building in Paris with ornate stone details and large windows at dusk" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFeyToNrSnDLEIvkL_bb7lLbuh8CpmLe2CfFa2o-qCo1TSpiPoFX6l1oPGlNJODJsXSJFtqZEnIQLCENGBUchFkGtMYBcPnDAnn2W67sDh0cKAEjJSiXhgfY1iyS3f7ohUrY1h-KB39zqYWtYwwItqnLO45RsYv7B74rOcik3RQ1wm8YGNu_OFW2pHeRVRCt1DrlojEPyYUX2YcYYah6x-JajGUeBeWL9t76gBG0gGeLCxgwvccaqitw-bkvjO1OgJqvf0rHQjjcyZ"/>
+</div>
+</div>
+<div class="w-full md:w-1/2">
+<h2 class="text-xs font-sans-modern uppercase tracking-[0.4em] text-primary mb-12">Global Footprint</h2>
+<h3 class="font-headline text-5xl mb-12">From Paris to Tokyo, a network of excellence.</h3>
+<div class="space-y-12">
+<div class="flex items-center gap-8 group">
+<span class="text-6xl font-serif-display text-primary/10 group-hover:text-primary/30 transition-colors duration-700">01</span>
+<div>
+<h4 class="font-sans-modern text-lg font-semibold uppercase tracking-widest">Europe</h4>
+<p class="text-sm opacity-60">Paris, Milan, London, Berlin</p>
+</div>
+</div>
+<div class="flex items-center gap-8 group">
+<span class="text-6xl font-serif-display text-primary/10 group-hover:text-primary/30 transition-colors duration-700">02</span>
+<div>
+<h4 class="font-sans-modern text-lg font-semibold uppercase tracking-widest">Asia Pacific</h4>
+<p class="text-sm opacity-60">Tokyo, Singapore, Sydney, Seoul</p>
+</div>
+</div>
+<div class="flex items-center gap-8 group">
+<span class="text-6xl font-serif-display text-primary/10 group-hover:text-primary/30 transition-colors duration-700">03</span>
+<div>
+<h4 class="font-sans-modern text-lg font-semibold uppercase tracking-widest">Americas</h4>
+<p class="text-sm opacity-60">New York, Los Angeles, Toronto</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 6: Closing Gate -->
+<section class="bg-surface-container py-32 border-y border-outline-variant/15">
+<div class="max-w-3xl mx-auto px-10 text-center">
+<h2 class="font-serif-display text-5xl italic mb-8">Not every salon becomes Emilio Beaufort.</h2>
+<p class="text-lg font-body text-on-surface-variant mb-12 leading-relaxed">
+                    We maintain an uncompromising standard for our partners. If you believe your salon represents the pinnacle of local craftsmanship, we invite you to begin the dialogue.
+                </p>
+<div class="flex flex-col items-center gap-6">
+<button class="bg-[#8C4A2F] text-[#F0EBE1] px-12 py-4 rounded-sm font-sans-modern text-sm uppercase tracking-[0.3em] hover:bg-[#C47A5A] transition-all duration-700 shadow-xl shadow-primary/10">
+                        Apply for Partnership
+                    </button>
+<span class="text-xs font-sans-modern uppercase tracking-widest opacity-40">Current waitlist: 4-6 Months</span>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#1C1917] text-[#F0EBE1] py-20 linen-texture">
+<div class="max-w-7xl mx-auto px-10">
+<div class="flex flex-col md:flex-row justify-between items-start gap-20 mb-20">
+<div class="max-w-sm">
+<img alt="Emilio Beaufort Logo Small" class="h-8 opacity-80 mb-8" data-alt="minimal logo variant for footer with clean sophisticated typography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXZ4ccZo8CGJxhh96gLjV7Kl9pqx3DPZRQU7wNLRc3MBIuI00HIHmCf0DLjTqv7fiUQdw1UUtfL5idKV4P59AqFdeioSrCd3m7VxMyBGEHlEUJYL9e9cWfxclEKvpNkCTHnQgMQmuSsSK3gj_er5W89Un9ylipkBbmu-xVV9rQYrBz9_3HT7l3pnNgh59Q64jyCvcSyTIfT4PUsmRggMFL9svBiuKhZtNUzkF-h9SQaBILMpJBS0Yqy9gcvHjOGLV8q0x_fBWWeqr6"/>
+<p class="font-body text-sm font-light leading-relaxed opacity-60">
+                        The world's most exclusive hair architecture collective. Dedicated to the preservation of European craftsmanship in the modern era.
+                    </p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-16">
+<div>
+<h5 class="font-sans-modern text-xs uppercase tracking-widest text-[#C47A5A] mb-6">Explore</h5>
+<ul class="space-y-4 text-sm opacity-60 font-light">
+<li class="hover:text-white transition-colors cursor-pointer">The Heritage</li>
+<li class="hover:text-white transition-colors cursor-pointer">Our Labs</li>
+<li class="hover:text-white transition-colors cursor-pointer">Atelier Finder</li>
+</ul>
+</div>
+<div>
+<h5 class="font-sans-modern text-xs uppercase tracking-widest text-[#C47A5A] mb-6">Partners</h5>
+<ul class="space-y-4 text-sm opacity-60 font-light">
+<li class="hover:text-white transition-colors cursor-pointer">Login</li>
+<li class="hover:text-white transition-colors cursor-pointer">Academy</li>
+<li class="hover:text-white transition-colors cursor-pointer">Orders</li>
+</ul>
+</div>
+<div>
+<h5 class="font-sans-modern text-xs uppercase tracking-widest text-[#C47A5A] mb-6">Legal</h5>
+<ul class="space-y-4 text-sm opacity-60 font-light">
+<li class="hover:text-white transition-colors cursor-pointer">Privacy Policy</li>
+<li class="hover:text-white transition-colors cursor-pointer">Terms</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="pt-8 border-t border-[#F0EBE1]/10 flex flex-col md:flex-row justify-between items-center gap-6">
+<p class="font-sans-modern font-light tracking-wide text-xs opacity-40">
+                    © Emilio Beaufort Pvt Ltd. All rights reserved.
+                </p>
+<div class="flex gap-8 opacity-40 text-xs font-sans-modern tracking-widest uppercase">
+<a class="hover:opacity-100 transition-opacity" href="#">Instagram</a>
+<a class="hover:opacity-100 transition-opacity" href="#">LinkedIn</a>
+<a class="hover:opacity-100 transition-opacity" href="#">Journal</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
